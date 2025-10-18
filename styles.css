@@ -1,0 +1,301 @@
+@import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Story+Script&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100..900;1,100..900&family=Story+Script&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #5f8575;
+  display: flex;
+  justify-content: center;
+  padding: 50px 0;
+}
+
+.wrapper {
+  width: 1280px;
+  height: 750px;
+  background-color: #080808;
+}
+
+.navigation {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 1110px;
+  height: 70px;
+  left: 85px;
+  border-radius: 0px 0px 8px 8px;
+  background-color: #1b1b1b;
+  margin: 0px 85px 80px 85px;
+}
+
+.left-section {
+  margin: 24px 95px 28px 95px;
+}
+
+.left-section ul {
+  display: flex;
+  list-style: none;
+  width: 717px;
+  height: 18px;
+  top: 24px;
+  left: 180px;
+  gap: 70px;
+}
+
+.left-section ul li a {
+  font-family: "IBM Plex Mono";
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 100%;
+  letter-spacing: 1%;
+  color: #9c9c9c;
+  text-decoration: none;
+}
+
+.left-section .home {
+  width: 34px;
+  height: 18px;
+  gap: 10px;
+}
+
+.left-section .case-studies,
+.testimonials {
+  width: 103px;
+  height: 18px;
+  gap: 10px;
+}
+
+.left-section .recent-work {
+  width: 94px;
+  height: 18px;
+  gap: 10px;
+}
+
+.left-section .get-in-touch {
+  width: 103px;
+  height: 18px;
+  gap: 10px;
+  text-transform: capitalize;
+}
+
+.social-media {
+  width: 107.54px;
+  height: 17px;
+  top: 26px;
+  left: 992px;
+  margin: 26px 95.46px 27px 0px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.social-media .linkedin {
+  width: 18px;
+  height: 17px;
+  opacity: 30%;
+  margin: 2px 25px 1.37px 0px;
+  cursor: pointer;
+}
+
+.social-media .behance {
+  width: 21.6px;
+  height: 13.63px;
+  top: 2px;
+  left: 43px;
+  opacity: 30%;
+  margin: 2px 25.4px 1.37px 0px;
+  cursor: pointer;
+}
+
+.social-media .twitter {
+  width: 17.54px;
+  height: 14.28px;
+  top: 2px;
+  left: 90px;
+  opacity: 30%;
+  margin: 2px 0px 0.72px 0px;
+  cursor: pointer;
+}
+
+.main-section {
+  display: flex;
+  justify-content: center;
+  gap: 32px;
+  position: relative;
+  top: 50px;
+}
+
+.intro {
+  width: 538px;
+  height: 247px;
+  top: 201px;
+  left: 180px;
+  gap: 30px;
+}
+
+.h2-p {
+  width: 492px;
+  height: 154px;
+  gap: 10px;
+}
+
+.h2 {
+  width: 481px;
+  height: 72px;
+  padding: 10px 0px;
+  gap: 10px;
+  margin: 0px 66px 10px 0px;
+}
+
+.p {
+  width: 492px;
+  height: 72px;
+  gap: 10px;
+}
+
+.intro h2 {
+  color: #ffffff;
+  font-weight: 800;
+  font-size: 44px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  font-family: "Raleway";
+  text-transform: capitalize;
+}
+
+.intro .p {
+  color: #9c9c9c;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 24px;
+  letter-spacing: 1%;
+  font-family: "IBM Plex Mono";
+}
+
+.intro button {
+  width: 307.89px;
+  height: 63px;
+  border-radius: 4px;
+  padding: 21px 64px;
+  gap: 10px;
+  background-color: #3f8e00;
+  border: 1px solid #62ba1b;
+  color: #ffffff;
+  font-family: "IBM Plex Mono";
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  margin-top: 70px;
+  margin-right: 184.11px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  white-space: nowrap;
+}
+
+.face-photo {
+  width: 350px;
+  height: 350px;
+  top: 150px;
+  left: 750px;
+  margin-top: -50px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.works p {
+  width: 93px;
+  height: 18px;
+  font-family: "IBM Plex Mono";
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: #ffffff;
+  margin: 109px 1007px 20px 180px;
+}
+
+.companies {
+  width: 920px;
+  height: 60px;
+  top: 595px;
+  left: 180px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  margin: 20px 180px 45px 180px;
+}
+
+.icons {
+  width: 160px;
+  height: 60px;
+  border: 1px solid #1b1b1b;
+  border-radius: 5px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.clickup {
+  width: 82.32px;
+  height: 20px;
+  top: 19.99px;
+  left: 39px;
+  opacity: 30%;
+  transform: rotate(0deg);
+}
+
+.dropbox {
+  width: 94.83px;
+  height: 22px;
+  top: 18.99px;
+  left: 223px;
+  opacity: 30%;
+  transform: rotate(0deg);
+}
+
+.paychex {
+  width: 87.06px;
+  height: 14px;
+  top: 22.99px;
+  left: 416px;
+  opacity: 30%;
+  transform: rotate(0deg);
+}
+
+.elastic {
+  width: 81.4px;
+  height: 28px;
+  top: 15.99px;
+  left: 609px;
+  opacity: 30%;
+  transform: rotate(0deg);
+}
+
+.stripe {
+  width: 60.08px;
+  height: 25px;
+  top: 17px;
+  left: 810px;
+  opacity: 30%;
+  transform: rotate(0deg);
+}
+
+span {
+  color: #9c9c9c;
+  font-weight: 500;
+  font-style: italic;
+  font-size: 14px;
+  line-height: 24px;
+  letter-spacing: 1%;
+  font-family: "IBM Plex Mono";
+  display: flex;
+  justify-content: center;
+}
